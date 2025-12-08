@@ -1,0 +1,57 @@
+/* Resetting default margin and padding for all elements */
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+/* Header Styling*/
+header {
+  background-color: #93d0f4;
+  text-align: center;
+  color: white;
+  padding: 10px;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.6;
+  padding: 10px;
+  margin: 0px;
+}
+
+/*table styling*/
+table {
+  background-color: #ddd;
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+
+td,
+th {
+  border: 1px solid;
+  padding: 10px;
+}
+
+/*footer styling*/
+footer {
+  background-color: #93d0f4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  color: white;
+}
+/*hyperlink styling*/
+a {
+  color: #0079c1;
+}
+
+/* Add in your own customisations */
+/*Section Styling*/
+section {
+  padding: 10px;
+  background-color: antiquewhite;
+}
